@@ -3,13 +3,17 @@
 ## 🖼️ Application Screenshots
 
 ### Hero Section
-![Hero Section](file:///C:/Users/verma/.gemini/antigravity-ide/brain/e9bfd80a-183c-4a19-8f76-4a437fe5d114/media__1781951262794.png)
+
+<img width="1438" height="692" alt="Screenshot 2026-06-20 155701" src="https://github.com/user-attachments/assets/3ec47041-cb14-4981-9559-44effc2a8dbd" />
+
 
 ### Three Pillars Section
-![Pillars Section](file:///C:/Users/verma/.gemini/antigravity-ide/brain/e9bfd80a-183c-4a19-8f76-4a437fe5d114/media__1781951270581.png)
+<img width="1377" height="693" alt="Screenshot 2026-06-20 155721" src="https://github.com/user-attachments/assets/d2ae67ce-cd6d-49af-b773-6b9fb57e7985" />
+
 
 ### Contact / Support Form
-![Contact Form](file:///C:/Users/verma/.gemini/antigravity-ide/brain/e9bfd80a-183c-4a19-8f76-4a437fe5d114/media__1781951142823.png)
+<img width="1332" height="697" alt="Screenshot 2026-06-20 155253" src="https://github.com/user-attachments/assets/31aeafd0-5d46-45d9-8c4e-9d910d1c7b9f" />
+
 
 ---
 
